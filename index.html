@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jejak Barang</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/">Jejak Barang</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu">&#9776;</button>
+    <nav id="nav">
+      <a href="#/" data-nav="beranda">Beranda</a>
+      <a href="#/lapor" data-nav="lapor">Lapor</a>
+      <a href="#/cari" data-nav="cari">Cari</a>
+      <a href="#/admin" data-nav="admin">Admin</a>
+    </nav>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="footer">
+    Jejak Barang &bull; Layanan barang hilang Kampus UIN Sunan Gunung Djati Bandung
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
